@@ -200,7 +200,7 @@ p { margin: 0 0 1em; }
 
 .facts {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin: 8px 0 48px;
 }
@@ -291,7 +291,7 @@ p { margin: 0 0 1em; }
 
 .contact-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
 }
 .contact-card {
